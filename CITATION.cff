@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying article when using FreqHete."
+title: FreqHete
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/weiAI1996/FreqHete"
+authors:
+  - family-names: Jing
+    given-names: Wei
+  - family-names: Li
+    given-names: Qiang
+  - family-names: Wang
+    given-names: Qi
+preferred-citation:
+  type: article
+  title: "Heterogeneous change detection via frequency domain interaction and statistical style embedding"
+  authors:
+    - family-names: Jing
+      given-names: Wei
+    - family-names: Li
+      given-names: Qiang
+    - family-names: Wang
+      given-names: Qi
+  journal: Pattern Recognition
+  volume: 180
+  start: 114393
+  year: 2026
+  doi: "10.1016/j.patcog.2026.114393"

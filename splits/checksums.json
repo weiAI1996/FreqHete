@@ -1,0 +1,10 @@
+{
+  "xiongan": {
+    "train": "ed2f9f9c21ebb09664936e421239b8057564a2eda7ff3151243d7230483eb287",
+    "test": "277b1cd867f4bacc007c265a3895c36134f00cbc5a261b0de1d6429674a10c1c"
+  },
+  "htcd": {
+    "train": "b850fb5682eb79fb03d88d59e36fb058051ecd6db212b72c77a83e433e0c4b47",
+    "test": "6302f6ab13cbb680504ad5fd2329be56a73b8120d2149477b9c31f4555bffd41"
+  }
+}

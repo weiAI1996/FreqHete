@@ -1,0 +1,316 @@
+{
+  "xiongan": {
+    "table": 1,
+    "epoch": 256,
+    "parameters": 22950546,
+    "tensors": 338,
+    "original_sha256": "da7fbef33d63184b2ed197697d09aef7a70605a848ce6c277eb47c6f149cb3e8",
+    "pairs": 413,
+    "counts": {
+      "tn": 104236677,
+      "fp": 660299,
+      "fn": 495909,
+      "tp": 2872587
+    },
+    "torch291_counts": {
+      "tn": 104236658,
+      "fp": 660318,
+      "fn": 495900,
+      "tp": 2872596
+    },
+    "paper_percent": {
+      "precision": 81.31,
+      "recall": 85.28,
+      "f1": 83.25,
+      "iou": 71.3
+    }
+  },
+  "htcd": {
+    "table": 2,
+    "epoch": 546,
+    "parameters": 23229193,
+    "tensors": 413,
+    "original_sha256": "1804571ad01af4b4e3fcfce72bae8d6389dc232555dcc620b1536b4a00c3e21c",
+    "pairs": 1321,
+    "counts": {
+      "tn": 84541284,
+      "fp": 135978,
+      "fn": 52661,
+      "tp": 1843133
+    },
+    "torch291_counts": {
+      "tn": 84541272,
+      "fp": 135990,
+      "fn": 52671,
+      "tp": 1843123
+    },
+    "paper_percent": {
+      "precision": 93.13,
+      "recall": 97.22,
+      "f1": 95.13,
+      "iou": 90.72
+    }
+  },
+  "baseline": {
+    "table": 3,
+    "epoch": 136,
+    "parameters": 22891394,
+    "tensors": 328,
+    "original_sha256": "441f5a4932249e79c35cf8ecda9d1d030b734a5a28933132a89cf47dd403fcb8",
+    "pairs": 413,
+    "counts": {
+      "tn": 103773656,
+      "fp": 1123320,
+      "fn": 348207,
+      "tp": 3020289
+    },
+    "torch291_counts": {
+      "tn": 103773600,
+      "fp": 1123376,
+      "fn": 348180,
+      "tp": 3020316
+    },
+    "paper_percent": {
+      "precision": 72.89,
+      "recall": 89.66,
+      "f1": 80.41,
+      "iou": 67.24
+    }
+  },
+  "style-only": {
+    "table": 3,
+    "epoch": 356,
+    "parameters": 22891394,
+    "tensors": 328,
+    "original_sha256": "e736a86424443d176a89754c0d537de903673492759d41be2cb37588c9e8240d",
+    "pairs": 413,
+    "counts": {
+      "tn": 104117805,
+      "fp": 779171,
+      "fn": 488200,
+      "tp": 2880296
+    },
+    "torch291_counts": {
+      "tn": 104117834,
+      "fp": 779142,
+      "fn": 488227,
+      "tp": 2880269
+    },
+    "paper_percent": {
+      "precision": 78.71,
+      "recall": 85.51,
+      "f1": 81.97,
+      "iou": 69.44
+    }
+  },
+  "interaction-only": {
+    "table": 3,
+    "epoch": 370,
+    "parameters": 22950546,
+    "tensors": 338,
+    "original_sha256": "3433ee943056a3e687d0c4b3e94880455cb8c54f126e9ec9788e28dae2b3878b",
+    "pairs": 413,
+    "counts": {
+      "tn": 104046603,
+      "fp": 850373,
+      "fn": 449539,
+      "tp": 2918957
+    },
+    "torch291_counts": {
+      "tn": 104046598,
+      "fp": 850378,
+      "fn": 449559,
+      "tp": 2918937
+    },
+    "paper_percent": {
+      "precision": 77.44,
+      "recall": 86.65,
+      "f1": 81.78,
+      "iou": 69.19
+    }
+  },
+  "freq-low": {
+    "table": 4,
+    "epoch": 52,
+    "parameters": 23229193,
+    "tensors": 413,
+    "original_sha256": "fdcf1853a6a99255c2e8026a6551a9b2e5470033d0c396abe3387ff7b5750ddd",
+    "pairs": 413,
+    "counts": {
+      "tn": 103961971,
+      "fp": 935005,
+      "fn": 366772,
+      "tp": 3001724
+    },
+    "torch291_counts": {
+      "tn": 103961861,
+      "fp": 935115,
+      "fn": 366704,
+      "tp": 3001792
+    },
+    "paper_percent": {
+      "iou": 69.75
+    }
+  },
+  "freq-high": {
+    "table": 4,
+    "epoch": 54,
+    "parameters": 23229193,
+    "tensors": 413,
+    "original_sha256": "c3b06f229eec1ce6101d98635b5f31ea894bf36866b5cce737cb5bec0017fb38",
+    "pairs": 413,
+    "counts": {
+      "tn": 103811162,
+      "fp": 1085814,
+      "fn": 470356,
+      "tp": 2898140
+    },
+    "torch291_counts": {
+      "tn": 103811083,
+      "fp": 1085893,
+      "fn": 470352,
+      "tp": 2898144
+    },
+    "paper_percent": {
+      "iou": 65.06
+    }
+  },
+  "freq-mid": {
+    "table": 4,
+    "epoch": 74,
+    "parameters": 23229193,
+    "tensors": 413,
+    "original_sha256": "26f13dd4c9658aca70b727ad01e601e65efc7b105dd778c3a9d00be0c572c849",
+    "pairs": 413,
+    "counts": {
+      "tn": 103999859,
+      "fp": 897117,
+      "fn": 554954,
+      "tp": 2813542
+    },
+    "torch291_counts": {
+      "tn": 103999892,
+      "fp": 897084,
+      "fn": 555005,
+      "tp": 2813491
+    },
+    "paper_percent": {
+      "iou": 65.96
+    }
+  },
+  "freq-full": {
+    "table": 4,
+    "epoch": 130,
+    "parameters": 23229193,
+    "tensors": 413,
+    "original_sha256": "d8cf77851274e7d977e356e193e5127eda410e9d7a652315c743f8c334f8bfcb",
+    "pairs": 413,
+    "counts": {
+      "tn": 103950221,
+      "fp": 946755,
+      "fn": 377144,
+      "tp": 2991352
+    },
+    "torch291_counts": {
+      "tn": 103950276,
+      "fp": 946700,
+      "fn": 377172,
+      "tp": 2991324
+    },
+    "paper_percent": {
+      "iou": 69.32
+    }
+  },
+  "freq-r010": {
+    "table": 4,
+    "epoch": 121,
+    "parameters": 23229193,
+    "tensors": 413,
+    "original_sha256": "0623545cf8728245302c48dd75104d07bb8ed5ee30fbb188b640fad695eb69c9",
+    "pairs": 413,
+    "counts": {
+      "tn": 103982068,
+      "fp": 914908,
+      "fn": 421628,
+      "tp": 2946868
+    },
+    "torch291_counts": {
+      "tn": 103981993,
+      "fp": 914983,
+      "fn": 421551,
+      "tp": 2946945
+    },
+    "paper_percent": {
+      "iou": 68.8
+    }
+  },
+  "freq-r040": {
+    "table": 4,
+    "epoch": 131,
+    "parameters": 23229193,
+    "tensors": 413,
+    "original_sha256": "08ea8095d934f4bccb31c09cf92be4c4149b441accd4959746fde2d40c8b906f",
+    "pairs": 413,
+    "counts": {
+      "tn": 103982921,
+      "fp": 914055,
+      "fn": 390008,
+      "tp": 2978488
+    },
+    "torch291_counts": {
+      "tn": 103983015,
+      "fp": 913961,
+      "fn": 390043,
+      "tp": 2978453
+    },
+    "paper_percent": {
+      "iou": 69.55
+    }
+  },
+  "freq-circle": {
+    "table": 4,
+    "epoch": 129,
+    "parameters": 23229193,
+    "tensors": 413,
+    "original_sha256": "ffacbfd6c064ee6901053751c626ca521b31f76bcf9d63dbb56cc8de751ac9f0",
+    "pairs": 413,
+    "counts": {
+      "tn": 103962441,
+      "fp": 934535,
+      "fn": 380892,
+      "tp": 2987604
+    },
+    "torch291_counts": {
+      "tn": 103962438,
+      "fp": 934538,
+      "fn": 380883,
+      "tp": 2987613
+    },
+    "paper_percent": {
+      "iou": 69.43
+    }
+  },
+  "freq-gaussian": {
+    "table": 4,
+    "epoch": 74,
+    "parameters": 23229193,
+    "tensors": 413,
+    "original_sha256": "d7c67144d4fd2fb7877be034d5272dbaf60517e466cbd6a9cd9c180b9ad307c6",
+    "pairs": 413,
+    "counts": {
+      "tn": 103951626,
+      "fp": 945350,
+      "fn": 398870,
+      "tp": 2969626
+    },
+    "torch291_counts": {
+      "tn": 103951444,
+      "fp": 945532,
+      "fn": 398823,
+      "tp": 2969673
+    },
+    "paper_percent": {
+      "iou": 68.84
+    }
+  }
+}

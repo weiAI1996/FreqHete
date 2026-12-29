@@ -1,0 +1,4 @@
+torch>=1.10
+numpy>=1.21
+Pillow>=9.1
+safetensors>=0.5

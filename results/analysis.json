@@ -1,0 +1,132 @@
+{
+  "bootstrap": {
+    "freq-full": {
+      "iou": 0.6932,
+      "ci": [
+        0.6541,
+        0.7278
+      ],
+      "delta": -0.0043,
+      "delta_ci": [
+        -0.0122,
+        0.0037
+      ],
+      "sig": false
+    },
+    "freq-circle": {
+      "iou": 0.6943,
+      "ci": [
+        0.6553,
+        0.7304
+      ],
+      "delta": -0.0032,
+      "delta_ci": [
+        -0.0108,
+        0.0045
+      ],
+      "sig": false
+    },
+    "freq-gaussian": {
+      "iou": 0.6884,
+      "ci": [
+        0.6496,
+        0.721
+      ],
+      "delta": -0.0091,
+      "delta_ci": [
+        -0.0175,
+        -0.0004
+      ],
+      "sig": true
+    },
+    "freq-low": {
+      "iou": 0.6975,
+      "ci": [
+        0.6584,
+        0.7306
+      ]
+    },
+    "freq-mid": {
+      "iou": 0.6596,
+      "ci": [
+        0.6206,
+        0.6925
+      ],
+      "delta": -0.0379,
+      "delta_ci": [
+        -0.0494,
+        -0.0263
+      ],
+      "sig": true
+    },
+    "freq-r040": {
+      "iou": 0.6955,
+      "ci": [
+        0.6584,
+        0.7247
+      ],
+      "delta": -0.002,
+      "delta_ci": [
+        -0.0091,
+        0.0052
+      ],
+      "sig": false
+    },
+    "freq-r010": {
+      "iou": 0.688,
+      "ci": [
+        0.6502,
+        0.7184
+      ],
+      "delta": -0.0095,
+      "delta_ci": [
+        -0.0176,
+        -0.0018
+      ],
+      "sig": true
+    },
+    "freq-high": {
+      "iou": 0.6506,
+      "ci": [
+        0.6105,
+        0.6845
+      ],
+      "delta": -0.0469,
+      "delta_ci": [
+        -0.0588,
+        -0.0354
+      ],
+      "sig": true
+    }
+  },
+  "five_fold_evaluation": {
+    "iou": {
+      "seed0": [
+        0.6912,
+        0.7094,
+        0.641,
+        0.7265,
+        0.6998
+      ],
+      "seed0_mean": 0.6936,
+      "seed0_std": 0.0322,
+      "mean_over_partitions": 0.6927,
+      "mean_std_over_partitions": 0.0384,
+      "cv_percent": 5.55
+    },
+    "f1": {
+      "seed0": [
+        0.8174,
+        0.83,
+        0.7812,
+        0.8416,
+        0.8234
+      ],
+      "seed0_mean": 0.8187,
+      "seed0_std": 0.0228,
+      "mean_over_partitions": 0.8179,
+      "mean_std_over_partitions": 0.0271,
+      "cv_percent": 3.31
+    }
+  }
+}
