@@ -4,10 +4,10 @@
 
 输入同一地区配准后的两幅三通道图像，模型输出与原图同分辨率的二值变化掩码。黑色 0 表示未变化，白色 255 表示变化。两个主模型使用了不同的网络配置，推理时请保持 A、B 的顺序。
 
-| 模型 | A → B | 测试对数 | 精确率 | 召回率 | F1 | 变化类 IoU |
-|---|---|---:|---:|---:|---:|---:|
-| `xiongan` | 光学 → SAR | 413 | 81.31 | 85.28 | 83.25 | 71.30 |
-| `htcd` | 卫星 → 无人机 | 1,321 | 93.13 | 97.22 | 95.13 | 90.72 |
+| 模型 | A → B | 测试对数 | 精确率 | 召回率 | F1 | 变化类 IoU | 权重 |
+|---|---|---:|---:|---:|---:|---:|---|
+| `xiongan` | 光学 → SAR | 413 | 81.31 | 85.28 | 83.25 | 71.30 | [下载雄安权重](https://github.com/weiAI1996/FreqHete/releases/download/v1.0.0/freqhete-xiongan.safetensors) |
+| `htcd` | 卫星 → 无人机 | 1,321 | 93.13 | 97.22 | 95.13 | 90.72 | [下载 HTCD 权重](https://github.com/weiAI1996/FreqHete/releases/download/v1.0.0/freqhete-htcd.safetensors) |
 
 以上为 PyTorch 1.10.0 + CUDA 11.3 全测试集推理结果，单位为百分比，与论文表 1、表 2 保留两位小数后一致。指标由全体测试像素的混淆矩阵计算，包含最后一个不满批次。
 
@@ -15,11 +15,11 @@
 
 ## 推理
 
-在项目根目录执行。完整离线包已包含 13 个 SafeTensors 权重，Git 源码只记录文件名与校验值。Python 环境、数据集及第三方预训练文件需另备。已有合适的运行环境时可以跳过安装。
+公开发布包含上表的两份主模型权重。下载所需的文件，保留原文件名并放入 `weights/`。在项目根目录执行以下命令。已有合适的 Python 环境时可以跳过安装。[v1.0.0 发布页](https://github.com/weiAI1996/FreqHete/releases/tag/v1.0.0)
 
 ```bash
 python -m pip install -r requirements.txt
-(cd weights && sha256sum -c SHA256SUMS)
+(cd weights && sha256sum -c --ignore-missing SHA256SUMS)
 python predict.py --profile xiongan --a optical.png --b sar.png --output change.png
 python predict.py --profile htcd --a satellite --b uav --output predictions
 ```
@@ -36,6 +36,11 @@ python prepare_data.py --dataset htcd --data-root data/htcd --split test
 
 python evaluate.py --profile xiongan --data-root data/xiongan --require-paper --output-dir outputs
 python evaluate.py --profile htcd --data-root data/htcd --require-paper --output-dir outputs
+```
+
+如持有对应的存档消融权重，可用以下命令重新评测。
+
+```bash
 python evaluate.py --profile components --data-root data/xiongan --verify --output-dir ablations
 python evaluate.py --profile frequency --data-root data/xiongan --verify --output-dir ablations
 python analyze.py --input-dir ablations
@@ -49,6 +54,6 @@ python analyze.py --input-dir ablations
 
 ## 训练和许可
 
-训练示例、历史配置与论文描述的差异见[训练说明](docs/training.md)。复现表格使用已训练的发布权重。重新训练的分数会随初始化、数据顺序和软件环境变化。
+训练示例、历史配置与论文描述的差异见[训练说明](docs/training.md)。复现表 1 和表 2 使用已训练的主模型权重。重新训练的分数会随初始化、数据顺序和软件环境变化。
 
-作者拥有授权权利的代码与[清单中的 13 份模型权重](weights/SHA256SUMS)均采用 [MIT 许可](LICENSE)。数据集、论文、第三方软件及原始预训练骨干各自遵循其许可。
+作者拥有授权权利的代码与[清单中的模型权重](weights/SHA256SUMS)均采用 [MIT 许可](LICENSE)。数据集、论文、第三方软件及原始预训练骨干各自遵循其许可。
