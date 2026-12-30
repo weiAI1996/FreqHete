@@ -40,6 +40,11 @@ The output is an 8-bit PNG at the input resolution, with 0 for unchanged pixels 
 
 ## Reproduce the paper
 
+| Dataset | Original dataset download | Extraction code |
+|---|---|---|
+| XiongAn | [Baidu Netdisk](https://pan.baidu.com/s/1S3nu7Hf8DV1Leu_JVkarig) | `open` |
+| HTCD | [Baidu Netdisk](https://pan.baidu.com/s/1cwlbQo5fAmlKkU1eMcGHww) | `n854` |
+
 Arrange [paired tiles and binary masks](docs/data.md) under `data/xiongan/test/{A,B,label}` and `data/htcd/test/{A,B,label}`, or supply your own roots. Use identical filenames for each triple.
 
 ```bash

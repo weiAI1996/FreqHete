@@ -28,6 +28,11 @@ python predict.py --profile htcd --a satellite --b uav --output predictions
 
 ## 复现实验
 
+| 数据集 | 原作者下载链接 | 提取码 |
+|---|---|---|
+| 雄安（XiongAn） | [百度网盘](https://pan.baidu.com/s/1S3nu7Hf8DV1Leu_JVkarig) | `open` |
+| HTCD | [百度网盘](https://pan.baidu.com/s/1cwlbQo5fAmlKkU1eMcGHww) | `n854` |
+
 按照[数据说明](docs/data.md)把同名图像和标签分别放在 `data/xiongan/test/{A,B,label}` 和 `data/htcd/test/{A,B,label}`。对照论文使用 Python 3.8 及 [参考环境](requirements-reference.txt)。环境支持 CUDA 时，脚本自动选用 GPU。
 
 ```bash

@@ -2,10 +2,10 @@
 
 Use the datasets under the terms of their providers. The release supplies split manifests, pixel checksums and per-tile evaluation counts. It excludes scene imagery, tiles and labels.
 
-| Dataset | Source | A | B | Size / stride | Train / test |
-|---|---|---|---|---|---:|
-| XiongAn | [HeteCD](https://github.com/weiAI1996/HeteCD) · [paper](https://doi.org/10.1016/j.isprsjprs.2025.03.008) | GF-2 optical RGB | GF-3 SAR, three bands in benchmark order | 512 / 256 px | 1,901 / 413 |
-| HTCD | [SUNet](https://github.com/ShaoRuizhe/SUNet-change_detection) · [paper](https://doi.org/10.3390/rs13183750) | Satellite RGB | UAV RGB | 256 / 128 px | 3,080 / 1,321 |
+| Dataset | Source | Original dataset download | A | B | Size / stride | Train / test |
+|---|---|---|---|---|---|---:|
+| XiongAn | [HeteCD](https://github.com/weiAI1996/HeteCD) · [paper](https://doi.org/10.1016/j.isprsjprs.2025.03.008) | [Baidu Netdisk](https://pan.baidu.com/s/1S3nu7Hf8DV1Leu_JVkarig), code `open` | GF-2 optical RGB | GF-3 SAR, three bands in benchmark order | 512 / 256 px | 1,901 / 413 |
+| HTCD | [SUNet](https://github.com/ShaoRuizhe/SUNet-change_detection) · [paper](https://doi.org/10.3390/rs13183750) | [Baidu Netdisk](https://pan.baidu.com/s/1cwlbQo5fAmlKkU1eMcGHww), code `n854` | Satellite RGB | UAV RGB | 256 / 128 px | 3,080 / 1,321 |
 
 Use the co-registered 8-bit benchmark products. New registrations, channel order changes, resampling or different radiometric conversions can change predictions. The supplied scripts start from registered images or tiles and do not perform raw SAR calibration, registration or sensor resampling.
 
